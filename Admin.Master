@@ -1,0 +1,46 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.master.cs" Inherits="WordsworthBookstore.Admin" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Wordsworth Bookstore</title>
+    <link rel="icon" type="image/x-icon" href="Documents/Admin favicon.png" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+                <div>
+                    <table style="width:100%;">
+                        <tr>
+                            <td>
+                                <asp:ImageButton ID="ImageButton1" runat="server" Height="231px" ImageUrl="~/images/Admin logo.jpg" Width="295px" />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <asp:Menu ID="Menu1" runat="server" Orientation="Horizontal">
+                                    <Items>
+                                        <asp:MenuItem NavigateUrl="~/ViewAll.aspx" Text="ViewAll" Value="ViewAll"></asp:MenuItem>
+                                        <asp:MenuItem NavigateUrl="~/SearchByGenre.aspx" Text="Search" Value="Search"></asp:MenuItem>
+                                        <asp:MenuItem NavigateUrl="~/SearchByLanguage.aspx" Text="Delete" Value="Delete"></asp:MenuItem>
+                                    </Items>
+                                    <StaticMenuStyle HorizontalPadding="20px" VerticalPadding="2px" />
+                                </asp:Menu>
+                                <br />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+        </div>
+    </form>
+</body>
+</html>
